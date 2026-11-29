@@ -35,7 +35,6 @@ const compareLinks = [
 const resourceLinks = [
   { label: "Blog", href: "/blog" },
   { label: "Open Source", href: "/open-source" },
-  { label: "Markdown Tool", href: "/markdown" },
 ];
 
 function Dropdown({

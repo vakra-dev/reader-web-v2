@@ -8,7 +8,6 @@ const columns = [
       { label: "Crawl", href: "/crawl" },
       { label: "Browser", href: "/browser" },
       { label: "Extract", href: "/extract" },
-      { label: "Markdown Tool", href: "/markdown" },
     ],
   },
   {
